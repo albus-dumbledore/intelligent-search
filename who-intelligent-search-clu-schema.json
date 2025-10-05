@@ -1,0 +1,777 @@
+{
+    "projectFileVersion": "2022-10-01-preview",
+    "stringIndexType": "Utf16CodeUnit",
+    "metadata": {
+        "projectKind": "Conversation",
+        "settings": {
+            "confidenceThreshold": 0
+        },
+        "projectName": "who-intelligent-search",
+        "multilingual": true,
+        "description": "",
+        "language": "en-us"
+    },
+    "assets": {
+        "projectKind": "Conversation",
+        "intents": [
+            {
+                "category": "None"
+            },
+            {
+                "category": "getData"
+            }
+        ],
+        "entities": [
+            {
+                "category": "indicator",
+                "compositionSetting": "combineComponents"
+            },
+            {
+                "category": "dimension",
+                "compositionSetting": "combineComponents"
+            }
+        ],
+        "utterances": [
+            {
+                "text": "What was the fatality rate for cholera in Norway in 1989",
+                "language": "en-us",
+                "intent": "getData",
+                "entities": [
+                    {
+                        "category": "indicator",
+                        "offset": 13,
+                        "length": 25
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 42,
+                        "length": 6
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 52,
+                        "length": 4
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "I want to know the cholera fatality rate in Bolivia in 1993",
+                "language": "en-us",
+                "intent": "getData",
+                "entities": [
+                    {
+                        "category": "indicator",
+                        "offset": 19,
+                        "length": 21
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 44,
+                        "length": 7
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 55,
+                        "length": 4
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "What was the fataility rate from Cholera in Afganistan in 1960?",
+                "language": "en-us",
+                "intent": "getData",
+                "entities": [
+                    {
+                        "category": "indicator",
+                        "offset": 13,
+                        "length": 27
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 44,
+                        "length": 10
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 58,
+                        "length": 4
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "I would like to know how many reported deaths from Cholera were in Denmark in 1993",
+                "language": "en-us",
+                "intent": "getData",
+                "entities": [
+                    {
+                        "category": "indicator",
+                        "offset": 30,
+                        "length": 28
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 67,
+                        "length": 7
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 78,
+                        "length": 4
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "How many reported deaths from Cholera were in Cameroon in 1993",
+                "language": "en-us",
+                "intent": "getData",
+                "entities": [
+                    {
+                        "category": "indicator",
+                        "offset": 9,
+                        "length": 28
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 46,
+                        "length": 8
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 58,
+                        "length": 4
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "How many people died from Cholera in Bolivia in 1993",
+                "language": "en-us",
+                "intent": "getData",
+                "entities": [
+                    {
+                        "category": "indicator",
+                        "offset": 9,
+                        "length": 24
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 37,
+                        "length": 7
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 48,
+                        "length": 4
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "I want to know the number of deaths from Cholera reported in Austria in 1993",
+                "language": "en-us",
+                "intent": "getData",
+                "entities": [
+                    {
+                        "category": "indicator",
+                        "offset": 19,
+                        "length": 29
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 61,
+                        "length": 7
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 72,
+                        "length": 4
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "How many people died from Cholera in Afganistan in 1960",
+                "language": "en-us",
+                "intent": "getData",
+                "entities": [
+                    {
+                        "category": "indicator",
+                        "offset": 16,
+                        "length": 17
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 37,
+                        "length": 10
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 51,
+                        "length": 4
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "How many cholera reported cases were in Ecuador in 1997",
+                "language": "en-us",
+                "intent": "getData",
+                "entities": [
+                    {
+                        "category": "indicator",
+                        "offset": 9,
+                        "length": 22
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 40,
+                        "length": 7
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 51,
+                        "length": 4
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "How many cases of cholera were reported in Chile in 1997",
+                "language": "en-us",
+                "intent": "getData",
+                "entities": [
+                    {
+                        "category": "indicator",
+                        "offset": 9,
+                        "length": 30
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 43,
+                        "length": 5
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 52,
+                        "length": 4
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "I want to know the number of cholera reported cases in Belize in 1997",
+                "language": "en-us",
+                "intent": "getData",
+                "entities": [
+                    {
+                        "category": "indicator",
+                        "offset": 19,
+                        "length": 32
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 55,
+                        "length": 6
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 65,
+                        "length": 4
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "I want to know how many cases of cholera were reported in Bangladesh in 1960",
+                "language": "en-us",
+                "intent": "getData",
+                "entities": [
+                    {
+                        "category": "indicator",
+                        "offset": 15,
+                        "length": 39
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 58,
+                        "length": 10
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 72,
+                        "length": 4
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "I want to know how many cases of cholera were reported in Afganistan in 1960",
+                "language": "en-us",
+                "intent": "getData",
+                "entities": [
+                    {
+                        "category": "indicator",
+                        "offset": 24,
+                        "length": 30
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 58,
+                        "length": 10
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 72,
+                        "length": 4
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "I want to know the fertility rate for women in Mali with an average income in 1995",
+                "language": "en-us",
+                "intent": "getData",
+                "entities": [
+                    {
+                        "category": "indicator",
+                        "offset": 19,
+                        "length": 24
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 47,
+                        "length": 4
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 60,
+                        "length": 14
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 78,
+                        "length": 4
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "I want to know the fertility rate for women in Maldives with an average level of wealth in 2016",
+                "language": "en-us",
+                "intent": "getData",
+                "entities": [
+                    {
+                        "category": "indicator",
+                        "offset": 19,
+                        "length": 24
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 47,
+                        "length": 8
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 64,
+                        "length": 23
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 91,
+                        "length": 4
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "I want to know the fertility rate in Maldives for the poorest women in 2009",
+                "language": "en-us",
+                "intent": "getData",
+                "entities": [
+                    {
+                        "category": "indicator",
+                        "offset": 19,
+                        "length": 14
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 37,
+                        "length": 8
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 50,
+                        "length": 17
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 71,
+                        "length": 4
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "I would like to know the fertility rate for women in malawi in the richest quintile in 2010",
+                "language": "en-us",
+                "intent": "getData",
+                "entities": [
+                    {
+                        "category": "indicator",
+                        "offset": 25,
+                        "length": 14
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 53,
+                        "length": 6
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 67,
+                        "length": 16
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 87,
+                        "length": 4
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "what was the fertility rate for women in malawi in 2006?",
+                "language": "en-us",
+                "intent": "getData",
+                "entities": [
+                    {
+                        "category": "indicator",
+                        "offset": 13,
+                        "length": 24
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 41,
+                        "length": 6
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 51,
+                        "length": 4
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "What was the adolescent fertility rate for women with primary education in Azerbaijan in 2006?",
+                "language": "en-us",
+                "intent": "getData",
+                "entities": [
+                    {
+                        "category": "indicator",
+                        "offset": 13,
+                        "length": 25
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 54,
+                        "length": 17
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 75,
+                        "length": 10
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 89,
+                        "length": 4
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "what was the fertility rate for adolescents with no education in Armenia in 2015?",
+                "language": "en-us",
+                "intent": "getData",
+                "entities": [
+                    {
+                        "category": "indicator",
+                        "offset": 13,
+                        "length": 30
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 49,
+                        "length": 12
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 65,
+                        "length": 7
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 76,
+                        "length": 4
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "What was the fertility rate for adolescents with secondary education in Argentina in 2011?",
+                "language": "en-us",
+                "intent": "getData",
+                "entities": [
+                    {
+                        "category": "indicator",
+                        "offset": 13,
+                        "length": 30
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 49,
+                        "length": 19
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 72,
+                        "length": 9
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 85,
+                        "length": 4
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "What was the adolescent fertility rate for women with Primary education in Bulgaria in 2013?",
+                "language": "en-us",
+                "intent": "getData",
+                "entities": [
+                    {
+                        "category": "indicator",
+                        "offset": 9,
+                        "length": 39
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 54,
+                        "length": 17
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 75,
+                        "length": 8
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 87,
+                        "length": 4
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "I want to know the fertility rate for women between 15 and 19 years old in Argentina",
+                "language": "en-us",
+                "intent": "getData",
+                "entities": [
+                    {
+                        "category": "indicator",
+                        "offset": 19,
+                        "length": 52
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 75,
+                        "length": 9
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "What was the fertility rate for adolescents in Albania in 2008?",
+                "language": "en-us",
+                "intent": "getData",
+                "entities": [
+                    {
+                        "category": "indicator",
+                        "offset": 13,
+                        "length": 30
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 47,
+                        "length": 7
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 58,
+                        "length": 4
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "What was the fertility rate for adolescents in Afganistan in 2010?",
+                "language": "en-us",
+                "intent": "getData",
+                "entities": [
+                    {
+                        "category": "indicator",
+                        "offset": 13,
+                        "length": 30
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 47,
+                        "length": 10
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 61,
+                        "length": 4
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "I would like to know how many surgeries for cataracts were covered in Italy in 2015 for women",
+                "language": "en-us",
+                "intent": "getData",
+                "entities": [
+                    {
+                        "category": "indicator",
+                        "offset": 21,
+                        "length": 45
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 70,
+                        "length": 5
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 79,
+                        "length": 4
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 84,
+                        "length": 9
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "How many women had coverage for cataract surgery in France in 2012?",
+                "language": "en-us",
+                "intent": "getData",
+                "entities": [
+                    {
+                        "category": "dimension",
+                        "offset": 9,
+                        "length": 5
+                    },
+                    {
+                        "category": "indicator",
+                        "offset": 19,
+                        "length": 29
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 52,
+                        "length": 6
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 62,
+                        "length": 4
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "What percentage of people had coverage for cataract surgery in Spain in 2015?",
+                "language": "en-us",
+                "intent": "getData",
+                "entities": [
+                    {
+                        "category": "indicator",
+                        "offset": 30,
+                        "length": 29
+                    },
+                    {
+                        "category": "indicator",
+                        "offset": 63,
+                        "length": 5
+                    },
+                    {
+                        "category": "indicator",
+                        "offset": 72,
+                        "length": 4
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "What was the surgical coverage for cataracts for males in Brazil in 2014?",
+                "language": "en-us",
+                "intent": "getData",
+                "entities": [
+                    {
+                        "category": "indicator",
+                        "offset": 13,
+                        "length": 31
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 45,
+                        "length": 9
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 58,
+                        "length": 6
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 68,
+                        "length": 4
+                    }
+                ],
+                "dataset": "Train"
+            },
+            {
+                "text": "What was the surgical coverage for cataracts in Argentina in 2013?",
+                "language": "en-us",
+                "intent": "getData",
+                "entities": [
+                    {
+                        "category": "indicator",
+                        "offset": 13,
+                        "length": 31
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 48,
+                        "length": 9
+                    },
+                    {
+                        "category": "dimension",
+                        "offset": 61,
+                        "length": 4
+                    }
+                ],
+                "dataset": "Train"
+            }
+        ]
+    }
+}
